@@ -30,7 +30,7 @@ pip install numpy pillow
 ## Usage
 
 ```bash
-python solution.py
+python pca.py
 ```
 
 ## Results
